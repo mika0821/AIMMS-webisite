@@ -1,27 +1,34 @@
-# AIMMS Website Redesign
+# AIMMS Bright Redesign
 
-Clean static redesign for the Armenian-International Mining and Metallurgy Society website.
+A clean, bright, professional static website for the Armenian-International Mining and Metallurgy Society.
 
 ## Files
 
-- `index.html` — all page content and structure
-- `css/styles.css` — responsive design, colors, layout, animations
-- `js/script.js` — mobile menu, scroll effects, event filters, mailto contact form
+- `index.html` — Home page
+- `mission.html` — Mission page
+- `steering-committee.html` — Steering Committee page
+- `events.html` — Events page with JavaScript filtering
+- `contact.html` — Separate Contact Us page
+- `css/styles.css` — Main design system and responsive layout
+- `js/script.js` — Mobile menu, reveal animations, event filters, mailto contact form
 
-## GitHub Pages setup
+## GitHub Pages upload
 
-1. Create a new GitHub repository.
-2. Upload `index.html`, the `css` folder, and the `js` folder.
+1. Create a GitHub repository.
+2. Upload all files and folders exactly as they are.
 3. Go to **Settings → Pages**.
-4. Under **Build and deployment**, choose:
-   - Source: **Deploy from a branch**
-   - Branch: **main**
-   - Folder: **/root**
-5. Click **Save**.
-6. Your website will appear at the GitHub Pages URL after GitHub finishes deploying.
+4. Set source to **Deploy from a branch**.
+5. Choose the `main` branch and `/root` folder.
+6. Save.
 
-## Editing
+## Things to replace before publishing
 
-- Change main text in `index.html`.
-- Change colors in `css/styles.css` under the `:root` variables.
-- The contact form is static and opens an email draft, which works well on GitHub Pages without backend hosting.
+Search inside the files for these values and replace if needed:
+
+- Email: `AIMMS301@gmail.com`
+- Address: `Yerevan, Armenia · Canada–Armenia professional network`
+- LinkedIn: `https://www.linkedin.com/company/armeniametallurgysociety/`
+- Instagram placeholder: `href="#"`
+- Facebook placeholder: `href="#"`
+
+The Instagram and Facebook links are included visually in the footer, but they are placeholders because official pages were not found publicly.

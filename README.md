@@ -9,6 +9,10 @@ A clean, bright, professional static website for the Armenian-International Mini
 - `steering-committee.html` — Steering Committee page
 - `events.html` — Events page with JavaScript filtering
 - `contact.html` — Separate Contact Us page
+- `assets/aimms-logo.svg` — Clean transparent vector logo used in the header and footer
+- `assets/aimms-logo-transparent.png` — High-resolution transparent PNG logo
+- `assets/aimms-icon.svg` — Transparent icon/favicon version
+- `assets/aimms-icon.png` — PNG icon version
 - `css/styles.css` — Main design system and responsive layout
 - `js/script.js` — Mobile menu, reveal animations, event filters, mailto contact form
 

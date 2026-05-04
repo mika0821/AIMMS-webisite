@@ -548,3 +548,53 @@ h3 { color: var(--heading); font-size: 1.13rem; line-height: 1.25; margin-bottom
   .event-date { min-height: 102px; grid-template-columns: auto auto auto; gap: 10px; }
   .footer-bottom { flex-direction: column; }
 }
+
+/* Real society logo */
+.brand-logo {
+  width: 250px;
+  height: auto;
+  max-height: 64px;
+  object-fit: contain;
+}
+
+.footer-logo {
+  width: min(280px, 100%);
+  height: auto;
+  object-fit: contain;
+}
+
+.footer-brand {
+  display: inline-flex;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 760px) {
+  .brand-logo {
+    width: 190px;
+    max-height: 52px;
+  }
+}
+
+.brand-logo {
+  height: 62px;
+  width: auto;
+  max-width: min(260px, 42vw);
+}
+
+.footer-logo {
+  height: 86px;
+  width: auto;
+  max-width: 100%;
+}
+
+@media (max-width: 1020px) {
+  .brand-logo { height: 56px; }
+}
+
+@media (max-width: 760px) {
+  .brand-logo {
+    height: 48px;
+    max-width: 190px;
+  }
+  .footer-logo { height: 74px; }
+}
